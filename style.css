@@ -1,0 +1,240 @@
+:root {
+  /* Claude Inspired Palette - Light Mode (Warm Beige) */
+  --bg-color: #f0eee6; /* Warm Beige / Bisque tone */
+  --text-color: #191919; /* Soft Charcoal */
+  --accent-color: #d97757; /* Terracotta / Burnt Orange */
+  --accent-hover: #b66348;
+  --secondary-accent: #191919; /* Black for secondary elements */
+  
+  --symbol-color: #d97757;
+  --symbol-opacity: 0.15;
+  
+  --glass-bg: rgba(240, 238, 230, 0.9);
+  --glass-border: rgba(25, 25, 25, 0.05);
+  
+  --button-bg: #d97757; /* Terracotta */
+  --button-text: #ffffff;
+
+  --hero-stack-gap: 6rem;
+  
+  --font-heading: "Fraunces", serif; /* Editorial Serif */
+  --font-body: "Inter", sans-serif; /* Clean Sans */
+}
+
+[data-theme="dark"] {
+  /* Claude Inspired Palette - Dark Mode (Soft Black) */
+  --bg-color: #191919; /* Deep Soft Black */
+  --text-color: #f0eee6; /* Warm White/Beige */
+  --accent-color: #d97757; /* Terracotta pops against black */
+  --accent-hover: #ed8b6b;
+  --secondary-accent: #f0eee6;
+  
+  --symbol-color: #f0eee6;
+  --symbol-opacity: 0.1;
+  
+  --glass-bg: rgba(25, 25, 25, 0.9);
+  --glass-border: rgba(240, 238, 230, 0.05);
+  
+  --button-bg: #f0eee6; /* White button in dark mode for contrast */
+  --button-text: #191919;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease,
+    border-color 0.4s ease;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  line-height: 1.6;
+}
+
+/* Background Symbols */
+#symbols-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.symbol {
+  position: absolute;
+  font-size: 3.9rem; /* Increased base size by ~30% */
+  color: var(--symbol-color);
+  opacity: var(--symbol-opacity);
+  /* Use mix-blend-mode for a more "printed" look */
+  mix-blend-mode: multiply; 
+}
+[data-theme="dark"] .symbol {
+    mix-blend-mode: overlay;
+}
+
+/* Positioning symbols randomly */
+.symbol:nth-child(1) { top: 10%; left: 10%; font-size: 5.2rem; } /* Increased */
+.symbol:nth-child(2) { top: 20%; right: 15%; font-size: 3.25rem; } /* Increased */
+.symbol:nth-child(3) { top: 40%; left: 20%; font-size: 3.9rem; } /* Increased */
+.symbol:nth-child(4) { top: 60%; right: 25%; font-size: 4.55rem; } /* Increased */
+.symbol:nth-child(5) { top: 80%; left: 5%; font-size: 2.6rem; } /* Increased */
+.symbol:nth-child(6) { top: 15%; left: 50%; font-size: 3.9rem; } /* Increased */
+.symbol:nth-child(7) { bottom: 10%; right: 10%; font-size: 5.2rem; } /* Increased */
+.symbol:nth-child(8) { bottom: 30%; left: 40%; font-size: 3.25rem; } /* Increased */
+.symbol:nth-child(9) { top: 50%; right: 5%; font-size: 4.55rem; } /* Increased */
+.symbol:nth-child(10) { bottom: 20%; left: 15%; font-size: 3.9rem; } /* Increased */
+
+/* Header & Toggle */
+header {
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  z-index: 100;
+}
+
+#theme-toggle {
+  background: transparent;
+  border: 1px solid var(--text-color);
+  color: var(--text-color);
+  width: 44px;
+  height: 44px;
+  border-radius: 8px; /* Slightly rounded squares like Claude buttons */
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  transition: all 0.2s ease;
+}
+
+#theme-toggle:hover {
+  background: var(--text-color);
+  color: var(--bg-color);
+}
+
+[data-theme="dark"] .fa-sun { display: block; }
+[data-theme="dark"] .fa-moon { display: none; }
+[data-theme="light"] .fa-sun { display: none; }
+[data-theme="light"] .fa-moon { display: block; }
+
+/* Main Content */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  min-height: 80vh;
+  padding: 40px 20px;
+}
+
+.content {
+  text-align: center;
+  max-width: 900px;
+  width: 100%;
+}
+
+.math-title {
+  font-family: var(--font-heading);
+  font-size: 4.5rem; /* Large, editorial headline */
+  font-weight: 400; /* Regular weight typical of serif headlines */
+  line-height: 1.1;
+  margin-bottom: 2rem;
+  color: var(--text-color);
+  letter-spacing: -1px; /* Tighter letter spacing for headlines */
+}
+
+.quote-section {
+  margin-bottom: 0;
+}
+
+blockquote {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--accent-color);
+}
+
+/* Call to Action Button */
+.cta-container {
+    margin-top: var(--hero-stack-gap);
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  padding: 16px 32px;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px; /* Rounded corners like Claude UI */
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  filter: brightness(1.1);
+}
+
+.availability {
+  display: flex;
+  justify-content: center;
+  gap: 8px; /* Reduced gap slightly */
+  flex-wrap: nowrap; /* Prevent wrapping if possible */
+  margin-top: var(--hero-stack-gap);
+}
+
+.bubble {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 8px 14px; /* Slightly reduced padding */
+  border: 1px solid var(--text-color);
+  border-radius: 8px; /* Less rounded corners */
+  color: var(--text-color);
+  background: transparent;
+  transition: all 0.3s;
+  white-space: nowrap; /* Ensure text stays on one line */
+}
+
+.bubble:hover {
+    background: var(--text-color);
+    color: var(--bg-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .math-title {
+    font-size: 3rem;
+  }
+  
+  blockquote {
+    font-size: 1.5rem;
+  }
+  
+  .symbol {
+    font-size: 2rem !important; /* Adjusted slightly */
+  }
+}
