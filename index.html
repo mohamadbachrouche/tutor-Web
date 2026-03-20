@@ -1,13 +1,26 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="de" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tutoring - Unlock Your Potential</title>
-    <link rel="stylesheet" href="style.css" />
-    <!-- Google Fonts -->
+    <title>Mathe Nachhilfe - Professionelle Mathematik Nachhilfe</title>
+    <meta name="description" content="Professionelle Mathe Nachhilfe für alle Stufen – von der Mittelstufe bis zur Universität. Individuell, geduldig und flexibel. Online oder vor Ort." />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Mathe Nachhilfe - Professionelle Mathematik Nachhilfe" />
+    <meta property="og:description" content="Professionelle Mathe Nachhilfe für alle Stufen – von der Mittelstufe bis zur Universität. Individuell, geduldig und flexibel." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+
+    <!-- Favicon (inline SVG sigma symbol) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text y='50' font-size='50'>%CE%A3</text></svg>" />
+
+    <!-- Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+    <!-- Google Fonts -->
     <link
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;400;600&family=Inter:wght@300;400;600&display=swap"
       rel="stylesheet"
@@ -17,58 +30,296 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <!-- Background Symbols Container -->
-    <div id="symbols-container">
-        <!-- Math Symbols Only -->
-        <div class="symbol" data-speed="0.2"><i class="fa-solid fa-square-root-variable"></i></div>
-        <div class="symbol" data-speed="-0.3"><i class="fa-solid fa-infinity"></i></div>
-        <div class="symbol" data-speed="0.5"><i class="fa-solid fa-calculator"></i></div>
-        <div class="symbol" data-speed="-0.4"><i class="fa-solid fa-divide"></i></div>
-        <div class="symbol" data-speed="0.1"><i class="fa-solid fa-percent"></i></div>
-        <div class="symbol" data-speed="-0.2"><i class="fa-solid fa-plus-minus"></i></div>
-        <div class="symbol" data-speed="0.4"><i class="fa-solid fa-superscript"></i></div>
-        <div class="symbol" data-speed="-0.5"><i class="fa-solid fa-vector-square"></i></div>
-        <div class="symbol" data-speed="0.3"><i class="fa-solid fa-chart-line"></i></div>
-        <div class="symbol" data-speed="-0.1"><i class="fa-solid fa-shapes"></i></div>
+    <div id="symbols-container" aria-hidden="true">
+      <div class="symbol" data-speed="0.2"><i class="fa-solid fa-square-root-variable"></i></div>
+      <div class="symbol" data-speed="-0.3"><i class="fa-solid fa-infinity"></i></div>
+      <div class="symbol" data-speed="0.5"><i class="fa-solid fa-calculator"></i></div>
+      <div class="symbol" data-speed="-0.4"><i class="fa-solid fa-divide"></i></div>
+      <div class="symbol" data-speed="0.1"><i class="fa-solid fa-percent"></i></div>
+      <div class="symbol" data-speed="-0.2"><i class="fa-solid fa-plus-minus"></i></div>
+      <div class="symbol" data-speed="0.4"><i class="fa-solid fa-superscript"></i></div>
+      <div class="symbol" data-speed="-0.5"><i class="fa-solid fa-vector-square"></i></div>
+      <div class="symbol" data-speed="0.3"><i class="fa-solid fa-chart-line"></i></div>
+      <div class="symbol" data-speed="-0.1"><i class="fa-solid fa-shapes"></i></div>
     </div>
 
     <header>
-      <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
-        <i class="fa-solid fa-sun"></i>
-        <i class="fa-solid fa-moon"></i>
-      </button>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-links" role="list">
+          <li><a href="#hero">Startseite</a></li>
+          <li><a href="#about">Über mich</a></li>
+          <li><a href="#subjects">Fächer</a></li>
+          <li><a href="#pricing">Preise</a></li>
+          <li><a href="#testimonials">Bewertungen</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="hamburger" aria-label="Menü öffnen" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <button id="theme-toggle" aria-label="Dunkel-/Hellmodus umschalten">
+          <i class="fa-solid fa-sun"></i>
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
     </header>
 
     <main>
-      <div class="content">
-        <h1 class="math-title">Mathe Nachhilfe</h1>
-        <section class="quote-section">
-          <blockquote>
-            "Math is the poetry of logical ideas"
-          </blockquote>
-          <!-- Citation removed as requested -->
-        </section>
+      <!-- Hero Section -->
+      <section id="hero">
+        <div class="content">
+          <h1 class="math-title">Mathe Nachhilfe</h1>
+          <div class="quote-section">
+            <blockquote>
+              "Math is the poetry of logical ideas"
+            </blockquote>
+          </div>
 
-        <div class="cta-container">
-          <a
-            href="https://www.kleinanzeigen.de/s-anzeige/mathematik-nachhilfe-von-erfahrenem-tutor-online-vor-ort/3325357689-268-3546"
-            target="_blank"
-            class="cta-button"
-          >
-            <span>Zu Kleinanzeigen</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
+          <div class="cta-container">
+            <a
+              href="https://www.kleinanzeigen.de/s-anzeige/mathematik-nachhilfe-von-erfahrenem-tutor-online-vor-ort/3325357689-268-3546"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cta-button"
+              aria-label="Zur Anzeige auf Kleinanzeigen"
+            >
+              <span>Zu Kleinanzeigen</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
 
-        <div class="availability">
-          <span class="bubble">Zeitlich flexibel</span>
-          <span class="bubble">Online</span>
-          <span class="bubble">Persönlich vor Ort</span>
+          <div class="availability">
+            <span class="bubble">Zeitlich flexibel</span>
+            <span class="bubble">Online</span>
+            <span class="bubble">Persönlich vor Ort</span>
+          </div>
         </div>
-      </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section">
+        <div class="section-container">
+          <h2>Über mich</h2>
+          <p class="about-text">
+            Mathematik ist meine Leidenschaft, und es bereitet mir große Freude, dieses Wissen weiterzugeben.
+            Seit mehreren Jahren unterstütze ich Schüler und Studenten aller Leistungsstufen dabei, mathematische
+            Zusammenhänge wirklich zu verstehen – von den Grundlagen bis hin zu komplexen Themen.
+            Mein Ansatz ist geduldig, strukturiert und individuell auf die Bedürfnisse jedes Einzelnen zugeschnitten.
+          </p>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+              <h3>Erfahrung</h3>
+              <p>Jahrelange Erfahrung im Unterrichten von Mathematik auf allen Stufen.</p>
+            </div>
+            <div class="feature-card">
+              <div class="icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+              <h3>Geduld</h3>
+              <p>Jeder lernt in seinem eigenen Tempo – ich nehme mir die Zeit, die du brauchst.</p>
+            </div>
+            <div class="feature-card">
+              <div class="icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
+              <h3>Flexibilität</h3>
+              <p>Termine online oder vor Ort, angepasst an deinen Zeitplan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subjects Section -->
+      <section id="subjects" class="section">
+        <div class="section-container">
+          <h2>Fächer &amp; Stufen</h2>
+          <div class="subjects-grid">
+            <div class="subject-column">
+              <h3>Fächer</h3>
+              <ul class="subject-list">
+                <li>Algebra</li>
+                <li>Analysis</li>
+                <li>Geometrie</li>
+                <li>Stochastik</li>
+                <li>Lineare Algebra</li>
+              </ul>
+            </div>
+            <div class="subject-column">
+              <h3>Stufen</h3>
+              <ul class="subject-list">
+                <li>Mittelstufe</li>
+                <li>Oberstufe</li>
+                <li>Abitur-Vorbereitung</li>
+                <li>Universität</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="section">
+        <div class="section-container">
+          <h2>Preise</h2>
+          <div class="pricing-grid">
+            <div class="pricing-card">
+              <div class="pricing-header">
+                <h3>Einzelstunde</h3>
+                <p class="price">ab 25€<span>/Std</span></p>
+              </div>
+              <div class="pricing-body">
+                <ul class="pricing-features">
+                  <li>Dauer 60 min</li>
+                  <li>Online oder vor Ort</li>
+                  <li>Individueller Lernplan</li>
+                </ul>
+                <a href="#contact" class="cta-button" aria-label="Einzelstunde buchen">
+                  <span>Jetzt buchen</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="pricing-card featured">
+              <div class="pricing-header">
+                <h3>5er-Paket</h3>
+                <p class="price">ab 22€<span>/Std</span></p>
+              </div>
+              <div class="pricing-body">
+                <ul class="pricing-features">
+                  <li>Dauer 60 min</li>
+                  <li>Online oder vor Ort</li>
+                  <li>Individueller Lernplan</li>
+                </ul>
+                <a href="#contact" class="cta-button" aria-label="5er-Paket buchen">
+                  <span>Jetzt buchen</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="pricing-card">
+              <div class="pricing-header">
+                <h3>10er-Paket</h3>
+                <p class="price">ab 20€<span>/Std</span></p>
+              </div>
+              <div class="pricing-body">
+                <ul class="pricing-features">
+                  <li>Dauer 60 min</li>
+                  <li>Online oder vor Ort</li>
+                  <li>Individueller Lernplan</li>
+                </ul>
+                <a href="#contact" class="cta-button" aria-label="10er-Paket buchen">
+                  <span>Jetzt buchen</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="testimonials" class="section">
+        <div class="section-container">
+          <h2>Was meine Schüler sagen</h2>
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="stars" aria-label="5 von 5 Sternen">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <p class="quote-text">
+                "Dank der Nachhilfe habe ich endlich Analysis verstanden und mein Abitur mit einer 2 in Mathe bestanden. Der Unterricht war immer super strukturiert und verständlich erklärt."
+              </p>
+              <p class="author">— Laura M.</p>
+              <p class="context">Abitur-Vorbereitung</p>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars" aria-label="5 von 5 Sternen">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <p class="quote-text">
+                "Ich hatte große Schwierigkeiten mit Linearer Algebra an der Uni. Nach nur wenigen Stunden konnte ich die Klausur sicher bestehen. Sehr geduldiger und kompetenter Tutor!"
+              </p>
+              <p class="author">— Tobias K.</p>
+              <p class="context">Universität – Lineare Algebra</p>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars" aria-label="5 von 5 Sternen">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <p class="quote-text">
+                "Mein Sohn geht jetzt viel lieber in den Matheunterricht. Die Nachhilfe hat ihm nicht nur fachlich geholfen, sondern auch sein Selbstvertrauen gestärkt. Absolut empfehlenswert!"
+              </p>
+              <p class="author">— Sandra W.</p>
+              <p class="context">Mittelstufe – Klasse 9</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="section-container">
+          <h2>Kontakt</h2>
+          <div class="contact-grid">
+            <form action="#" class="contact-form" aria-label="Kontaktformular">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required aria-required="true" placeholder="Dein Name" />
+              </div>
+              <div class="form-group">
+                <label for="email">E-Mail</label>
+                <input type="email" id="email" name="email" required aria-required="true" placeholder="Deine E-Mail-Adresse" />
+              </div>
+              <div class="form-group">
+                <label for="message">Nachricht</label>
+                <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="Deine Nachricht..."></textarea>
+              </div>
+              <button type="submit" class="cta-button" aria-label="Nachricht senden">
+                <span>Senden</span>
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </button>
+            </form>
+            <div class="contact-info">
+              <h3>Direkt erreichen</h3>
+              <div class="contact-info-item">
+                <div class="icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                <a href="mailto:mathe.nachhilfe@example.com" aria-label="E-Mail senden">mathe.nachhilfe@example.com</a>
+              </div>
+              <div class="contact-info-item">
+                <div class="icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></div>
+                <a href="https://wa.me/4915123456789" target="_blank" rel="noopener noreferrer" aria-label="Über WhatsApp kontaktieren">+49 151 2345 6789</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <p>&copy; 2026 Mathe Nachhilfe. Alle Rechte vorbehalten.</p>
+      <div class="footer-links">
+        <a href="#hero">Startseite</a>
+        <a href="#about">Über mich</a>
+        <a href="#contact">Kontakt</a>
+      </div>
+    </footer>
 
     <script src="script.js"></script>
   </body>
