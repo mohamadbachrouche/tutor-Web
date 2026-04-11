@@ -3,7 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional math tutoring — flexible online and in-person lessons from an experienced tutor." />
+    <meta property="og:title" content="Mathe Nachhilfe - Unlock Your Potential" />
+    <meta property="og:description" content="Professional math tutoring — flexible online and in-person lessons from an experienced tutor." />
+    <meta property="og:type" content="website" />
     <title>Tutoring - Unlock Your Potential</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
     <link rel="stylesheet" href="style.css" />
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,7 +25,7 @@
   </head>
   <body>
     <!-- Background Symbols Container -->
-    <div id="symbols-container">
+    <div id="symbols-container" aria-hidden="true">
         <!-- Math Symbols Only -->
         <div class="symbol" data-speed="0.2"><i class="fa-solid fa-square-root-variable"></i></div>
         <div class="symbol" data-speed="-0.3"><i class="fa-solid fa-infinity"></i></div>
@@ -46,15 +51,16 @@
         <h1 class="math-title">Mathe Nachhilfe</h1>
         <section class="quote-section">
           <blockquote>
-            "Math is the poetry of logical ideas"
+            <p>"Math is the poetry of logical ideas"</p>
+            <cite>— Albert Einstein</cite>
           </blockquote>
-          <!-- Citation removed as requested -->
         </section>
 
         <div class="cta-container">
           <a
             href="https://www.kleinanzeigen.de/s-anzeige/mathematik-nachhilfe-von-erfahrenem-tutor-online-vor-ort/3325357689-268-3546"
             target="_blank"
+            rel="noopener noreferrer"
             class="cta-button"
           >
             <span>Zu Kleinanzeigen</span>
@@ -62,11 +68,12 @@
           </a>
         </div>
 
-        <div class="availability">
-          <span class="bubble">Zeitlich flexibel</span>
-          <span class="bubble">Online</span>
-          <span class="bubble">Persönlich vor Ort</span>
-        </div>
+        <dl class="availability">
+          <dt class="visually-hidden">Verfügbarkeit</dt>
+          <dd><span class="bubble">Zeitlich flexibel</span></dd>
+          <dd><span class="bubble">Online</span></dd>
+          <dd><span class="bubble">Persönlich vor Ort</span></dd>
+        </dl>
       </div>
     </main>
 
