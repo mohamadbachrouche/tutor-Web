@@ -1,9 +1,24 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="de" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tutoring - Unlock Your Potential</title>
+    <title>Mathe Nachhilfe - Unlock Your Potential</title>
+    <!-- Apply saved theme before CSS loads to prevent FOUC -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {
+          /* localStorage may be unavailable (e.g., privacy mode) */
+        }
+      })();
+    </script>
     <link rel="stylesheet" href="style.css" />
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,24 +35,24 @@
   </head>
   <body>
     <!-- Background Symbols Container -->
-    <div id="symbols-container">
+    <div id="symbols-container" aria-hidden="true">
         <!-- Math Symbols Only -->
-        <div class="symbol" data-speed="0.2"><i class="fa-solid fa-square-root-variable"></i></div>
-        <div class="symbol" data-speed="-0.3"><i class="fa-solid fa-infinity"></i></div>
-        <div class="symbol" data-speed="0.5"><i class="fa-solid fa-calculator"></i></div>
-        <div class="symbol" data-speed="-0.4"><i class="fa-solid fa-divide"></i></div>
-        <div class="symbol" data-speed="0.1"><i class="fa-solid fa-percent"></i></div>
-        <div class="symbol" data-speed="-0.2"><i class="fa-solid fa-plus-minus"></i></div>
-        <div class="symbol" data-speed="0.4"><i class="fa-solid fa-superscript"></i></div>
-        <div class="symbol" data-speed="-0.5"><i class="fa-solid fa-vector-square"></i></div>
-        <div class="symbol" data-speed="0.3"><i class="fa-solid fa-chart-line"></i></div>
-        <div class="symbol" data-speed="-0.1"><i class="fa-solid fa-shapes"></i></div>
+        <div class="symbol" data-speed="0.2"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="-0.3"><i class="fa-solid fa-infinity" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="0.5"><i class="fa-solid fa-calculator" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="-0.4"><i class="fa-solid fa-divide" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="0.1"><i class="fa-solid fa-percent" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="-0.2"><i class="fa-solid fa-plus-minus" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="0.4"><i class="fa-solid fa-superscript" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="-0.5"><i class="fa-solid fa-vector-square" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="0.3"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+        <div class="symbol" data-speed="-0.1"><i class="fa-solid fa-shapes" aria-hidden="true"></i></div>
     </div>
 
     <header>
       <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
-        <i class="fa-solid fa-sun"></i>
-        <i class="fa-solid fa-moon"></i>
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
       </button>
     </header>
 
@@ -55,10 +70,11 @@
           <a
             href="https://www.kleinanzeigen.de/s-anzeige/mathematik-nachhilfe-von-erfahrenem-tutor-online-vor-ort/3325357689-268-3546"
             target="_blank"
+            rel="noopener noreferrer"
             class="cta-button"
           >
             <span>Zu Kleinanzeigen</span>
-            <i class="fa-solid fa-arrow-right"></i>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
 
